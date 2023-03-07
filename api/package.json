@@ -4,10 +4,10 @@
   "description": "The Node.js REST API for the OAuth system.",
   "main": "dist/src/index.js",
   "scripts": {
-    "start": "ts-node src/index.ts",
-    "start:respawn": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "build": "tsc",
-    "run": "node dist/src/index.js",
+    "start": "node init && ts-node src/index.ts",
+    "start:respawn": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "node init && tsc",
+    "run": "node init && node dist/src/index.js",
     "lint": "prettier --write ."
   },
   "author": "EternalMoon1234 (Gautam Paranjape)",
